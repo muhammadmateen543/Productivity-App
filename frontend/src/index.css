@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --card-bg: rgba(255,255,255,0.03);
+  --card-border: rgba(255,255,255,0.06);
+  --muted: rgba(161,176,194,0.75);
+  --text: #E6EEF6;
+}
+
+html,body,#root{height:100%}
+body{
+  font-family:'Inter',sans-serif;
+  background: linear-gradient(180deg, #07102E 0%, #0E1629 100%);
+  color: var(--text);
+}
+
+/* glass card */
+.card-glass{
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-radius: 1rem;
+}
+.muted { color: var(--muted); }
+.small { font-size: .85rem; }
+.rounded-2xl { border-radius: 1rem; }

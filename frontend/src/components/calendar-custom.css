@@ -1,0 +1,36 @@
+.custom-calendar {
+  background-color: #1e1e2f; /* Dark background */
+  color: white;
+  border: none;
+  padding: 10px;
+}
+
+.custom-calendar .react-calendar__tile {
+  background: transparent;
+  color: #ccc;
+  border-radius: 8px;
+}
+
+.custom-calendar .react-calendar__tile--active {
+  background: #6366f1 !important; /* Accent color */
+  color: white !important;
+}
+
+.custom-calendar .react-calendar__tile--now {
+  background: #374151;
+  color: white;
+  border: 1px solid #6366f1;
+}
+
+.custom-calendar .react-calendar__navigation {
+  background: transparent;
+  color: white;
+}
+
+.custom-calendar .react-calendar__navigation button {
+  color: white;
+}
+
+.custom-calendar abbr {
+  text-decoration: none !important;
+}
